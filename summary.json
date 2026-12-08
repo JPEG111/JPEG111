@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "total": 116,
   "current": 0,
   "best": 5,
@@ -71,7 +71,7 @@
       },
       {
         "start": "2026-12-01",
-        "end": "2026-12-06",
+        "end": "2026-12-08",
         "count": 6
       }
     ],
@@ -125,7 +125,7 @@
         "value": 110
       },
       {
-        "date": "2026-12-06",
+        "date": "2026-12-08",
         "value": 116
       }
     ]
@@ -147,14 +147,6 @@
     }
   ],
   "recentDays": [
-    {
-      "date": "2026-10-12",
-      "contributionCount": 0
-    },
-    {
-      "date": "2026-10-13",
-      "contributionCount": 0
-    },
     {
       "date": "2026-10-14",
       "contributionCount": 0
@@ -369,6 +361,14 @@
     },
     {
       "date": "2026-12-06",
+      "contributionCount": 0
+    },
+    {
+      "date": "2026-12-07",
+      "contributionCount": 0
+    },
+    {
+      "date": "2026-12-08",
       "contributionCount": 0
     }
   ],
