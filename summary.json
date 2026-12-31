@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "total": 123,
-  "current": 1,
+  "current": 0,
   "best": 5,
   "languages": [
     {
@@ -71,7 +71,7 @@
       },
       {
         "start": "2026-12-01",
-        "end": "2026-12-30",
+        "end": "2026-12-31",
         "count": 12
       }
     ],
@@ -125,7 +125,7 @@
         "value": 110
       },
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "value": 122
       }
     ]
@@ -147,10 +147,6 @@
     }
   ],
   "recentDays": [
-    {
-      "date": "2026-11-05",
-      "contributionCount": 0
-    },
     {
       "date": "2026-11-06",
       "contributionCount": 0
@@ -369,6 +365,10 @@
     },
     {
       "date": "2026-12-30",
+      "contributionCount": 0
+    },
+    {
+      "date": "2026-12-31",
       "contributionCount": 0
     }
   ],
